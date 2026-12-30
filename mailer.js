@@ -4,29 +4,6 @@ const mailgun = new Mailgun(formData);
 const mg = mailgun.client({username: 'api', key: process.env.MAILGUN_TOKEN});
 
 var mailer = {
-
-  // sendMail: (output, email)=>{
-  // const sgMail = require('@sendgrid/mail');
-  // sgMail.setApiKey(process.env.SENDGRID_API_KEY);
-  //   const msg = {
-  //       to: email,
-  //       from: process.env.FROM_EMAIL,
-  //       subject: 'Your Daily Tarot Card!',
-  //       text: 'Your card is '
-  //        + output.card.name
-  //        + output.text + '!\n'
-  //        + output.card.keywords.join('\n')
-  // };
-
-  //   sgMail
-  //       .send(msg)
-  //       .then(() => {
-  //         console.log('Email sent');
-  //       })
-  //       .catch((error) => {
-  //         console.error(error);
-  //       });
-  // },
   sendWithMailGun: (output, email) => {
     const text = 'Your card is '
     + output.card.name

@@ -11,7 +11,6 @@ Upgrades to this include:<br/>
 -~~Deploy~~[You can see it here: https://daily-tarot-eta.vercel.app/]<br/>
 -~~Add key words for the card~~ <br/>
 -~~Mail the card automatically~~<br/>
--~~Add a continuous deployment pipeline~~ [INCLUDES AUTOMATED TESTING WITH TRAVIS]<br/>
 -~~Run as a cron job daily~~<br/>
 -~~Add metadata for SEO~~<br/>
 -~~Add a cool 404 page (Tower?)~~<br/>
@@ -19,6 +18,7 @@ Upgrades to this include:<br/>
 -~~Change email handling to a post~~<br/>
 -~~Validate email input~~<br/>
 -Get a domain, wire up real email service with MailGun
+-Add a continuous deployment pipeline<br/>
 -Add Sender Authentication<br/>
 -Add tests [IN PROGRESS, ADDITIONAL TESTS RECENTLY ADDED]<br/>
 -Mail via formatted HTML email<br/>
