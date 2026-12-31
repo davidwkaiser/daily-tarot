@@ -3,11 +3,11 @@ import bodyParser from 'body-parser';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import fn from '../functions.cjs';
-// import * as mailer from '../mailer.cjs';
+import mailer from '../mailer.cjs';
 
-import { BirdClient } from "@messagebird/sdk";
-const apiKey = process.env.BIRD_API_KEY || "";
-const bird = new BirdClient({ apiKey: apiKey });
+// import { BirdClient } from "@messagebird/sdk";
+// const apiKey = process.env.BIRD_API_KEY || "";
+// const bird = new BirdClient({ apiKey: apiKey });
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -48,12 +48,13 @@ app.get('/', async function(req, res) {
     + output.card.keywords.join('\n');
 
   res.render('index', { status: output });
-      const msg = await bird.email.send({
-      from: { email: "onboarding@messagebird.dev", name: "Bird" },
-      to: ["davidwkaiser@yahoo.com"],
-      subject: "Your Daily Tarot Card",
-      html: `<div>${outputText}</div>`
-    });
+  mailer.sendWithBird(output, process.env.TO_EMAIL);
+  // const msg = await bird.email.send({
+  //     from: { email: "onboarding@messagebird.dev", name: "Bird" },
+  //     to: ["davidwkaiser@yahoo.com"],
+  //     subject: "Your Daily Tarot Card",
+  //     html: `<div>${outputText}</div>`
+  //   });
 });
 
 app.use(function(req, res) {
