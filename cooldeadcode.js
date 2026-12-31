@@ -23,3 +23,22 @@
 //   },
 //   start: true
 // })
+
+
+// BIRD API key
+// bk_us1_2EpVgTHtBWn5MNzsdovTiH82UC7Nr
+
+// curl -X POST “https://us1.platform.bird.com/v1/email/messages” \
+//   -H “Authorization: Bearer bk_us1_2EpVgTHtBWn5MNzsdovTiH82UC7Nr” \
+//   -H “Content-Type: application/json” \
+//   -d ‘{
+//     “from”: {
+//       “email”: “onboarding@messagebird.dev”,
+//       “name”: “Bird”
+//     },
+//     “to”: [
+//       “davidwkaiser@yahoo.com”
+//     ],
+//     “subject”: “Hello World”,
+//     “html”: “<p>You made your <strong>first email fly</strong>. Congratulations!</p>”
+//   }’
