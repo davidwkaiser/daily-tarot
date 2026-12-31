@@ -37,7 +37,10 @@ app.get('/cron', cron);
 app.get('/', async function(req, res) {
   const output = fn.getCard();
   mailer.sendWithBird(output, process.env.TO_EMAIL);
-  res.render('index', { status: output });
+  setTimeout(() => {
+    res.render('index', { status: output });
+  }, 500);
+
 });
 
 app.use(function(req, res) {
