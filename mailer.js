@@ -16,5 +16,6 @@ export const mailer = {
       subject: "Your Daily Tarot Card",
       html: `<div>${text}</div>`
     });
+    console.log("Bird email sent:", msg);
   }
 };
